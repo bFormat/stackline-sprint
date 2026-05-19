@@ -1,0 +1,11 @@
+{
+  "name": "stackline-sprint",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/smoke-test.mjs",
+    "check": "node --check src/engine.js && node --check src/game.js && node --check scripts/smoke-test.mjs",
+    "serve": "python -m http.server 8788"
+  }
+}

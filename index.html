@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stackline Sprint</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="stage" aria-label="Stackline Sprint game">
+      <div class="brand">
+        <p class="kicker">40-line falling-block sprint</p>
+        <h1>Stackline Sprint</h1>
+      </div>
+
+      <div class="game-layout">
+        <aside class="side left">
+          <section class="panel">
+            <h2>Hold</h2>
+            <canvas id="hold" width="160" height="120" aria-label="Held piece"></canvas>
+          </section>
+          <section class="panel stats">
+            <h2>Run</h2>
+            <dl>
+              <div><dt>Time</dt><dd id="time">00:00.000</dd></div>
+              <div><dt>Best</dt><dd id="best">--:--.---</dd></div>
+              <div><dt>Lines</dt><dd id="lines">0 / 40</dd></div>
+              <div><dt>Score</dt><dd id="score">0</dd></div>
+              <div><dt>Level</dt><dd id="level">1</dd></div>
+            </dl>
+          </section>
+        </aside>
+
+        <div class="board-wrap">
+          <canvas id="board" width="360" height="720" aria-label="Game board"></canvas>
+          <div id="overlay" class="overlay">
+            <strong>Ready</strong>
+            <span>Space starts with a hard drop</span>
+          </div>
+        </div>
+
+        <aside class="side right">
+          <section class="panel">
+            <h2>Next</h2>
+            <canvas id="next" width="180" height="360" aria-label="Next pieces"></canvas>
+          </section>
+          <section class="panel controls">
+            <h2>Keys</h2>
+            <p><b>Move</b> Arrows</p>
+            <p><b>Drop</b> Space</p>
+            <p><b>Rotate</b> Z / X / Up</p>
+            <p><b>Hold</b> C / Shift</p>
+            <p><b>Pause</b> P</p>
+          </section>
+        </aside>
+      </div>
+
+      <div class="touch-controls" aria-label="Touch controls">
+        <button data-action="left">Left</button>
+        <button data-action="right">Right</button>
+        <button data-action="rotate">Rotate</button>
+        <button data-action="soft">Down</button>
+        <button data-action="hard">Drop</button>
+        <button data-action="hold">Hold</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="src/game.js"></script>
+</body>
+</html>
